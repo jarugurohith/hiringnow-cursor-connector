@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "hiringnow": {
+      "url": "https://api.hiringnow.ai/mcp"
+    }
+  }
+}

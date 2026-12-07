@@ -1,0 +1,24 @@
+{
+  "name": "hiringnow",
+  "displayName": "HiringNow",
+  "version": "1.0.0",
+  "description": "Your AI job search agent: search jobs on company career pages, tailor your resume to each role, and auto-apply with your approval, from your HiringNow account.",
+  "author": {
+    "name": "HiringNow",
+    "email": "help@hiringnow.ai"
+  },
+  "homepage": "https://hiringnow.ai",
+  "repository": "https://github.com/jarugurohith/hiringnow-cursor-connector",
+  "license": "MIT",
+  "keywords": [
+    "job-search",
+    "auto-apply",
+    "job-application",
+    "resume",
+    "resume-tailoring",
+    "career",
+    "jobs",
+    "mcp"
+  ],
+  "logo": "assets/logo.png"
+}
